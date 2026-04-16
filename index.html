@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHOP.CO</title>
+  <link rel="stylesheet" href="style.css" /><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Josefin+Sans:wght@700&family=Cormorant+Garamond:wght@700&family=Italiana&family=Raleway:wght@300&display=swap" rel="stylesheet"/>
+ <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <!-- banner -->
+<div class="top-banner" id="topBanner">
+     Sign up and get 20% off to your first order.
+     <a class="a-banner" href="#">Sign Up Now</a>
+     <button id="closeBtn">✕</button>
+</div>
+<!-- navbar -->
+ <nav class="navbar">
+  <div class="nav-inner">
+      <!-- logo -->
+     <a href="index.html" class="logo">SHOP.CO</a>
+     <!-- nav-links -->
+     <ul class="nav-links">
+        <li><a href="category.html">Shop ▾</a></li>
+        <li><a href="category.html">On Sale</a></li>
+        <li><a href="category.html">New Arrivals</a></li>
+        <li><a href="category.html">Brands</a></li>
+     </ul>
+     <!-- search -->
+    <div class="nav-search">
+        <i data-feather="search"></i>
+        <input type="text" placeholder="Search for products...">
+    </div>
+    <!-- icons -->
+    <div class="nav-icons">
+     <a href="cart.html" class="icon-btn">
+     <i data-feather="shopping-cart"></i>
+     </a>
+     <a href="#" class="icon-btn">
+      <i data-feather="user"></i>
+     </a>
+    </div>
+     </div>
+ </div>
+ </nav>
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+     <h1>FIND CLOTHES<br>THAT MATCHES<br>YOUR STYLE</h1>
+     <p>Browse through our diverse range of meticulously crafted garments, designed to bring out your individuality.</p>
+     <a href="category.html" class="btn-primary">Shop Now →</a>
+
+       <div class="hero-stats">
+
+        <div class="stat">
+        <span class="stat-num">200+</span>
+        <span class="stat-label">International Brands</span>
+        </div>
+   
+        <div class="stat-divider"></div>
+
+        <div class="stat">
+        <span class="stat-num">2,000+</span>
+        <span class="stat-label">High-Quality Products</span>
+        </div>
+
+        <div class="stat-divider"></div>
+
+        <div class="stat">
+        <span class="stat-num">30,000+</span>
+        <span class="stat-label">Happy Customers</span>
+        </div>
+   </div>
+  </div>
+  <!-- //image -->
+  <div class="hero-image">
+    <img src="img/p1.png" alt="Fashion"/>
+  </div>
+</section>
+<!-- BRANDS  -->
+<div class="brands-bar">
+  <span class="brand-versace">VERSACE</span>
+  <span class="brand-zara">ZARA</span>
+  <span class="brand-gucci">GUCCI</span>
+  <span class="brand-prada">PRADA</span>
+  <span class="brand-ck">Calvin Klein</span>
+</div>
+<!-- NEW ARRIVALS -->
+ <section class="products-section">
+  <h2 class="section-title">NEW ARRIVALS</h2>
+
+  <div class="products-grid" id="newArrivals"></div>
+
+  <div class="view-all-wrap">
+    <a href="category.html" class="btn-outline">View All</a>
+  </div>
+</section>
+
+<!-- TOP SELLING -->
+<section class="products-section">
+  <h2 class="section-title">TOP SELLING</h2>
+  <div class="products-grid" id="topSelling"></div>
+
+  <div class="view-all-wrap">
+    <a href="category.html" class="btn-outline">View All</a>
+  </div>
+</section>
+<!-- BROWSE BY STYLE -->
+<section class="style-section">
+  <h2 class="section-title">BROWSE BY DRESS STYLE</h2>
+
+  <div class="style-grid">
+
+    <a href="category.html" class="style-card">
+      <span>Casual</span>
+      <img src="img/casual.jpg" alt="Casual"/>
+    </a>
+
+    <a href="category.html" class="style-card">
+      <span>Formal</span>
+      <img src="img/formal.jpg" alt="Formal"/>
+    </a>
+
+    <a href="category.html" class="style-card">
+      <span>Party</span>
+      <img src="img/party.jpg" alt="Party"/>
+    </a>
+
+    <a href="category.html" class="style-card">
+      <span>Gym</span>
+      <img src="img/gym.jpg" alt="Gym"/>
+    </a>
+
+  </div>
+</section>
+<!-- REVIEWS -->
+<section class="reviews-section">
+  <h2 class="section-title left">OUR HAPPY CUSTOMERS</h2>
+
+  <div class="reviews-nav">
+    <button id="prevReview">←</button>
+    <button id="nextReview">→</button>
+  </div>
+
+  <div class="reviews-track" id="reviewsTrack">
+
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <strong>Sarah M.</strong> <span class="verified">✔</span>
+      <p>"I absolutely love this shop! Quality and style exceeded my expectations."</p>
+    </div>
+
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <strong>Alex K.</strong> <span class="verified">✔</span>
+      <p>"Finding clothes that match my personal style used to be a challenge until I discovered Shop.co."</p>
+    </div>
+
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <strong>James L.</strong> <span class="verified">✔</span>
+      <p>"The selection is diverse and on-point with the latest trends!"</p>
+    </div>
+
+    <div class="review-card">
+      <div class="review-stars">★★★★☆</div>
+      <strong>Mia R.</strong> <span class="verified">✔</span>
+      <p>"Shop.co has completely transformed my wardrobe. Stylish and perfect fit."</p>
+    </div>
+
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <strong>Omar T.</strong> <span class="verified">✔</span>
+      <p>"Best online shop ever! Fast delivery and amazing quality."</p>
+    </div>
+
+    <div class="review-card">
+      <div class="review-stars">★★★★☆</div>
+      <strong>Nour H.</strong> <span class="verified">✔</span>
+      <p>"Love the variety of styles. Found exactly what I was looking for!"</p>
+    </div>
+  </div>
+</section>
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="newsletter-inner">
+
+    <h2>STAY UPTO DATE ABOUT<br>OUR LATEST OFFERS</h2>
+
+    <div class="newsletter-form">
+      <input type="email" placeholder="✉ Enter your email address" />
+      <button>Subscribe to Newsletter</button>
+    </div>
+  </div>
+</section>
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="footer-top">
+
+   
+    <div class="footer-brand">
+      <div class="logo">SHOP.CO</div>
+      <p>We have clothes that suits your style and which you're proud to wear. From women to men.</p>
+      <div class="social-links">
+        <a href="#"><i data-feather="twitter"></i></a>
+        <a href="#"><i data-feather="facebook"></i></a>
+        <a href="#"><i data-feather="instagram"></i></a>
+        <a href="#"><i data-feather="linkedin"></i></a>
+      </div>
+    </div>
+
+    <!-- الروابط -->
+    <div class="footer-links">
+
+      <div>
+        <h4>COMPANY</h4>
+        <a href="#">About</a>
+        <a href="#">Features</a>
+        <a href="#">Works</a>
+        <a href="#">Career</a>
+      </div>
+
+      <div>
+        <h4>HELP</h4>
+        <a href="#">Customer Support</a>
+        <a href="#">Delivery Details</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+
+      <div>
+        <h4>FAQ</h4>
+        <a href="#">Account</a>
+        <a href="#">Manage Deliveries</a>
+        <a href="#">Orders</a>
+        <a href="#">Payments</a>
+      </div>
+
+      <div>
+        <h4>RESOURCES</h4>
+        <a href="#">Free eBooks</a>
+        <a href="#">Dev Tutorial</a>
+        <a href="#">How to - Blog</a>
+        <a href="#">Youtube Playlist</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>Shop.co © 2000-2023, All Rights Reserved</span>
+    <div class="payment-icons">
+      <span>VISA</span>
+      <span>MC</span>
+      <span>PayPal</span>
+      <span>ApplePay</span>
+      <span>GPay</span>
+    </div>
+  </div>
+
+</footer>
+  <script src="main.js"></script>
+</body>
+</html>

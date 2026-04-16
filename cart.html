@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Cart - SHOP.CO</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+<!-- BANNER -->
+<div class="top-banner" id="topBanner">
+  Sign up and get 20% off to your first order.
+  <a href="#">Sign Up Now</a>
+  <button id="closeBtn">✕</button>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">SHOP.CO</a>
+    <ul class="nav-links">
+      <li><a href="category.html">Shop ▾</a></li>
+      <li><a href="category.html">On Sale</a></li>
+      <li><a href="category.html">New Arrivals</a></li>
+      <li><a href="#">Brands</a></li>
+    </ul>
+    <div class="nav-search">
+      <i data-feather="search"></i>
+      <input type="text" placeholder="Search for products..." />
+    </div>
+    <div class="nav-icons">
+      <a href="cart.html" class="icon-btn">
+        <i data-feather="shopping-cart"></i>
+      </a>
+      <a href="#" class="icon-btn">
+        <i data-feather="user"></i>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb-wrap">
+  <div class="breadcrumb">
+    <a href="index.html">Home</a>
+    <span>›</span>
+    <span>Cart</span>
+  </div>
+</div>
+<!-- CART -->
+<div class="cart-layout">
+
+  <!-- الأيتمز على الشمال -->
+  <div class="cart-items-wrap">
+    <h1 class="cart-page-title">YOUR CART</h1>
+    <div id="cartItemsList"></div>
+  </div>
+
+  <!-- الملخص على اليمين -->
+  <div class="order-summary">
+    <h2 class="summary-title">Order Summary</h2>
+
+    <div class="summary-row">
+      <span>Subtotal</span>
+      <span id="summarySubtotal">$0</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Discount (-20%)</span>
+      <span id="summaryDiscount" class="discount-amount">-$0</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Delivery Fee</span>
+      <span id="summaryDelivery">$15</span>
+    </div>
+
+    <div class="summary-divider"></div>
+
+    <div class="summary-row total-row">
+      <span>Total</span>
+      <span id="summaryTotal">$0</span>
+    </div>
+
+    <!-- Promo Code -->
+    <div class="promo-wrap">
+      <div class="promo-input-wrap">
+        <i data-feather="tag"></i>
+        <input type="text" id="promoInput" placeholder="Add promo code" />
+      </div>
+      <button class="btn-primary promo-btn" id="applyPromo">Apply</button>
+    </div>
+    <div id="promoMsg" class="promo-msg"></div>
+
+    <button class="btn-primary checkout-btn" id="checkoutBtn">
+      Go to Checkout →
+    </button>
+
+  </div>
+
+</div>
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="newsletter-inner">
+    <h2>STAY UPTO DATE ABOUT<br>OUR LATEST OFFERS</h2>
+    <div class="newsletter-form">
+      <input type="email" placeholder="✉ Enter your email address" />
+      <button>Subscribe to Newsletter</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="logo">SHOP.CO</div>
+      <p>We have clothes that suits your style. From women to men.</p>
+      <div class="social-links">
+        <a href="#"><i data-feather="twitter"></i></a>
+        <a href="#"><i data-feather="facebook"></i></a>
+        <a href="#"><i data-feather="instagram"></i></a>
+         <a href="#"><i data-feather="linkedin"></i></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <div>
+        <h4>COMPANY</h4>
+        <a href="#">About</a>
+        <a href="#">Features</a>
+        <a href="#">Works</a>
+        <a href="#">Career</a>
+      </div>
+      <div>
+        <h4>HELP</h4>
+        <a href="#">Customer Support</a>
+        <a href="#">Delivery Details</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+      <div>
+        <h4>FAQ</h4>
+        <a href="#">Account</a>
+        <a href="#">Manage Deliveries</a>
+        <a href="#">Orders</a>
+        <a href="#">Payments</a>
+      </div>
+      <div>
+        <h4>RESOURCES</h4>
+        <a href="#">Free eBooks</a>
+        <a href="#">Dev Tutorial</a>
+        <a href="#">How to - Blog</a>
+        <a href="#">Youtube Playlist</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>Shop.co © 2000-2023, All Rights Reserved</span>
+    <div class="payment-icons">
+      <span>VISA</span>
+      <span>MC</span>
+      <span>PayPal</span>
+      <span>ApplePay</span>
+      <span>GPay</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script src="cart.js"></script>
+</body>
+</html>

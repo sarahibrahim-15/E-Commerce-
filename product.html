@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product - SHOP.CO</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+
+  <!-- BANNER -->
+  <div class="top-banner" id="topBanner">
+    Sign up and get 20% off to your first order.
+    <a href="#">Sign Up Now</a>
+    <button id="closeBtn">✕</button>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">SHOP.CO</a>
+      <ul class="nav-links">
+        <li><a href="category.html">Shop ▾</a></li>
+        <li><a href="category.html">On Sale</a></li>
+        <li><a href="category.html">New Arrivals</a></li>
+        <li><a href="#">Brands</a></li>
+      </ul>
+      
+      <div class="nav-search">
+        <i data-feather="search"></i>
+        <input type="text" placeholder="Search for products..." />
+      </div>
+      <div class="nav-icons">
+        <a href="cart.html" class="icon-btn">
+          <i data-feather="shopping-cart"></i>
+        </a>
+        <a href="#" class="icon-btn">
+          <i data-feather="user"></i>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb-wrap">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <span>›</span>
+      <a href="category.html">Shop</a>
+      <span>›</span>
+      <span id="breadcrumbProduct">Product</span>
+    </div>
+  </div>
+  <!-- PRODUCT DETAIL -->
+<div class="product-detail-layout" id="productDetail">
+
+  <div class="product-gallery">
+    <div class="gallery-thumbs" id="galleryThumbs"></div>
+    <div class="gallery-main">
+      <img id="mainImage" src="" alt="Product" />
+    </div>
+  </div>
+
+  <div class="product-info-wrap">
+    <h1 class="product-info-title" id="productTitle">Loading...</h1>
+    <div class="product-info-rating">
+      <span class="stars" id="productStars">★★★★★</span>
+      <span id="productRating">4.5/5</span>
+    </div>
+    <div class="product-info-price">
+      <span class="price-main" id="productPrice">$0</span>
+    </div>
+    <p class="product-info-desc" id="productDesc">Loading...</p>
+    <div class="product-option-label">Select Colors</div>
+    <div class="product-colors">
+      <button class="swatch active" style="background:#4b5320"></button>
+      <button class="swatch" style="background:#1e3a2f"></button>
+      <button class="swatch" style="background:#1e2a4a"></button>
+    </div>
+    <div class="product-option-label">Choose Size</div>
+    <div class="product-sizes">
+      <button class="size-btn">Small</button>
+      <button class="size-btn active">Medium</button>
+      <button class="size-btn">Large</button>
+      <button class="size-btn">X-Large</button>
+    </div>
+    <div class="product-actions">
+      <div class="qty-control">
+        <button class="qty-btn" id="qtyMinus">−</button>
+        <span class="qty-num" id="qtyDisplay">1</span>
+        <button class="qty-btn" id="qtyPlus">+</button>
+      </div>
+      <button class="add-to-cart-btn" id="addToCartBtn">Add to Cart</button>
+    </div>
+  </div>
+
+</div>
+
+<!-- TABS -->
+<div class="tabs-section">
+  <div class="tabs-nav">
+    <button class="tab-btn" data-tab="details">Product Details</button>
+    <button class="tab-btn active" data-tab="reviews">Rating & Reviews</button>
+    <button class="tab-btn" data-tab="faq">FAQs</button>
+  </div>
+  <div class="tab-content" id="tabContent"></div>
+</div>
+
+<!-- YOU MIGHT ALSO LIKE -->
+<section class="products-section">
+  <h2 class="section-title">YOU MIGHT ALSO LIKE</h2>
+  <div class="products-grid" id="relatedProducts"></div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="newsletter-inner">
+    <h2>STAY UPTO DATE ABOUT<br>OUR LATEST OFFERS</h2>
+    <div class="newsletter-form">
+      <input type="email" placeholder="✉ Enter your email address" />
+      <button>Subscribe to Newsletter</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="logo">SHOP.CO</div>
+      <p>We have clothes that suits your style. From women to men.</p>
+      <div class="social-links">
+        <a href="#"><i data-feather="twitter"></i></a>
+        <a href="#"><i data-feather="facebook"></i></a>
+        <a href="#"><i data-feather="instagram"></i></a>
+         <a href="#"><i data-feather="linkedin"></i></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <div>
+        <h4>COMPANY</h4>
+        <a href="#">About</a>
+        <a href="#">Features</a>
+        <a href="#">Works</a>
+        <a href="#">Career</a>
+      </div>
+      <div>
+        <h4>HELP</h4>
+        <a href="#">Customer Support</a>
+        <a href="#">Delivery Details</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+      <div>
+        <h4>FAQ</h4>
+        <a href="#">Account</a>
+        <a href="#">Manage Deliveries</a>
+        <a href="#">Orders</a>
+        <a href="#">Payments</a>
+      </div>
+      <div>
+        <h4>RESOURCES</h4>
+        <a href="#">Free eBooks</a>
+        <a href="#">Dev Tutorial</a>
+        <a href="#">How to - Blog</a>
+        <a href="#">Youtube Playlist</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>Shop.co © 2000-2023, All Rights Reserved</span>
+    <div class="payment-icons">
+      <span>VISA</span>
+      <span>MC</span>
+      <span>PayPal</span>
+      <span>ApplePay</span>
+      <span>GPay</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+<script src="product.js"></script>
+
+</body>
+</html>

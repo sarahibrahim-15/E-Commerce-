@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Category - SHOP.CO</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+<!-- BANNER -->
+ <div class="top-banner" id="topBanner">
+  Sign up and get 20% off to your first order.
+  <a href="#">Sign Up Now</a>
+  <button id="closeBtn">✕</button>
+ </div>
+<!-- NAVBAR -->
+    <nav class="navbar">
+    <div class="nav-inner">
+
+    <a href="index.html" class="logo">SHOP.CO</a>
+
+    <ul class="nav-links">
+      <li><a href="category.html">Shop ▾</a></li>
+      <li><a href="category.html">On Sale</a></li>
+      <li><a href="category.html">New Arrivals</a></li>
+      <li><a href="#">Brands</a></li>
+    </ul>
+
+    <div class="nav-search">
+      <i data-feather="search"></i>
+      <input type="text" id="searchInput" placeholder="Search for products..." />
+    </div>
+
+    <div class="nav-icons">
+      <a href="cart.html" class="icon-btn">
+        <i data-feather="shopping-cart"></i>
+      </a>
+      <a href="#" class="icon-btn">
+        <i data-feather="user"></i>
+      </a>
+    </div>
+
+  </div>
+  </nav>
+<!-- BREADCRUMB -->
+  <div class="breadcrumb-wrap">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>›</span> <span>Shop</span>
+    </div>
+  </div>
+<!-- MAIN LAYOUT -->
+<div class="category-layout">
+
+  <!-- FILTERS -->
+  <aside class="filters-sidebar">
+<div class="filters-header">
+  <span>Filters</span>
+  <i data-feather="sliders"></i>
+</div>
+
+<div class="filter-divider"></div>
+
+<!-- Categories -->
+<div class="filter-group">
+  <div class="filter-item-link">T-shirts <span>›</span></div>
+  <div class="filter-item-link">Shorts <span>›</span></div>
+  <div class="filter-item-link">Shirts <span>›</span></div>
+  <div class="filter-item-link">Hoodie <span>›</span></div>
+  <div class="filter-item-link">Jeans <span>›</span></div>
+</div>
+
+<div class="filter-divider"></div>
+
+<!-- Price -->
+<div class="filter-group">
+  <div class="filter-group-title">Price</div>
+  <div class="price-range-wrap">
+    <input type="range" id="priceMin" min="0" max="500" value="0" class="price-range" />
+    <input type="range" id="priceMax" min="0" max="500" value="500" class="price-range" />
+    <div class="price-labels">
+      <span id="priceMinLabel">$0</span>
+      <span id="priceMaxLabel">$500</span>
+    </div>
+  </div>
+</div>
+
+<div class="filter-divider"></div>
+
+<!-- Colors -->
+<div class="filter-group">
+  <div class="filter-group-title">Colors</div>
+  <div class="color-swatches">
+    <button class="swatch" style="background:hsl(142, 71%, 45%)"></button>
+    <button class="swatch" style="background:#ef4444"></button>
+    <button class="swatch" style="background:#eab308"></button>
+    <button class="swatch" style="background:#f97316"></button>
+    <button class="swatch" style="background:#06b6d4"></button>
+    <button class="swatch active" style="background:#3b82f6"></button>
+    <button class="swatch" style="background:#8b5cf6"></button>
+    <button class="swatch" style="background:#ec4899"></button>
+    <button class="swatch" style="background:white;border:1px solid #ccc"></button>
+    <button class="swatch" style="background:black"></button>
+  </div>
+</div>
+
+<div class="filter-divider"></div>
+
+<!-- Size -->
+<div class="filter-group">
+  <div class="filter-group-title">Size</div>
+  <div class="size-options">
+    <button class="size-btn">XX-Small</button>
+    <button class="size-btn">X-Small</button>
+    <button class="size-btn">Small</button>
+    <button class="size-btn">Medium</button>
+    <button class="size-btn active">Large</button>
+    <button class="size-btn">X-Large</button>
+    <button class="size-btn">XX-Large</button>
+    <button class="size-btn">3X-Large</button>
+    <button class="size-btn">4X-Large</button>
+  </div>
+</div>
+
+<div class="filter-divider"></div>
+
+<!-- Dress Style -->
+<div class="filter-group">
+  <div class="filter-group-title">Dress Style</div>
+  <div class="filter-item-link">Casual <span>›</span></div>
+  <div class="filter-item-link">Formal <span>›</span></div>
+  <div class="filter-item-link">Party <span>›</span></div>
+  <div class="filter-item-link">Gym <span>›</span></div>
+</div>
+
+<div class="filter-divider"></div>
+
+<!-- Apply Button -->
+<button class="btn-primary apply-filter-btn" id="applyFilter">
+  Apply Filter
+</button>
+
+</aside>
+<!-- Products -->
+<div class="category-main">
+
+  <!-- Top Bar -->
+  <div class="category-top-bar">
+    <h1 class="category-title">Fashion</h1>
+    <div class="category-controls">
+      <span id="productCount" class="product-count">Loading...</span>
+      <div class="sort-select-wrap">
+        Sort by:
+        <select id="sortSelect" class="sort-select">
+          <option value="rating">Most Popular</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="title">Name A-Z</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCTS FROM API -->
+  <div class="products-grid" id="categoryProducts"></div>
+
+  <!-- PAGINATION -->
+  <div class="pagination" id="pagination"></div>
+
+</div>
+
+</div> 
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="newsletter-inner">
+    <h2>STAY UP TO DATE ABOUT<br>OUR LATEST OFFERS</h2>
+    <div class="newsletter-form">
+      <input type="email" placeholder="✉ Enter your email address" />
+      <button>Subscribe to Newsletter</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="logo">SHOP.CO</div>
+      <p>We have clothes that suits your style. From women to men.</p>
+      <div class="social-links">
+        <a href="#"><i data-feather="twitter"></i></a>
+        <a href="#"><i data-feather="facebook"></i></a>
+        <a href="#"><i data-feather="instagram"></i></a>
+        <a href="#"><i data-feather="linkedin"></i></a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <div>
+        <h4>COMPANY</h4>
+        <a href="#">About</a>
+        <a href="#">Features</a>
+        <a href="#">Works</a>
+        <a href="#">Career</a>
+      </div>
+      <div>
+        <h4>HELP</h4>
+        <a href="#">Customer Support</a>
+        <a href="#">Delivery Details</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+      <div>
+        <h4>FAQ</h4>
+        <a href="#">Account</a>
+        <a href="#">Manage Deliveries</a>
+        <a href="#">Orders</a>
+        <a href="#">Payments</a>
+      </div>
+      <div>
+        <h4>RESOURCES</h4>
+        <a href="#">Free eBooks</a>
+        <a href="#">Dev Tutorial</a>
+        <a href="#">How to - Blog</a>
+        <a href="#">Youtube Playlist</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>Shop.co © 2000-2023, All Rights Reserved</span>
+    <div class="payment-icons">
+      <span>VISA</span>
+      <span>MC</span>
+      <span>PayPal</span>
+      <span>ApplePay</span>
+      <span>GPay</span>
+    </div>
+  </div>
+</footer>
+
+
+ <script src="main.js"></script>
+  <script src="category.js"></script>
+</body>
+</body>
+</html>
